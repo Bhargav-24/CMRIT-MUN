@@ -27,8 +27,8 @@
     <div class="hero-copy">
       <p class="kicker"><span></span> CMR Institute of Technology · Hyderabad</p>
       <h1>A seat at the table.<br><em>A voice that matters.</em></h1>
-      <p class="tag">Three days of diplomacy, debate, and ideas in motion. Step into the room, find your voice, and help shape what comes next.</p>
-      <div class="hero-meta"><span>CMRIT MODEL UNITED NATIONS</span><i></i><span>DATES TO BE ANNOUNCED</span></div>
+      <p class="tag">Three days of diplomacy, debate, and ideas in motion. Step into the room, present your case, and help shape what comes next.</p>
+      <div class="hero-meta"><span>CMRIT MODEL UNITED NATIONS</span><i></i><span>27–29 JANUARY 2027</span></div>
       <div class="cta"><a href="#register" class="btn">Register your interest</a><a href="#committees" class="btn ghost">Explore committees <span aria-hidden="true">↗</span></a></div>
     </div>
     <div class="orbit-mark" aria-label="Diplomacy, debate, dialogue">
@@ -49,8 +49,8 @@
 
 <div class="marquee" aria-label="Diplomacy, debate, resolution, leadership, negotiation">
   <div class="marquee-track">
-    <div class="marquee-group"><span>Diplomacy</span><span>Debate</span><span>Resolution</span><span>Leadership</span><span>Negotiation</span></div>
-    <div class="marquee-group" aria-hidden="true"><span>Diplomacy</span><span>Debate</span><span>Resolution</span><span>Leadership</span><span>Negotiation</span></div>
+    <div class="marquee-group"><span>Diplomacy</span><i aria-hidden="true"></i><span>Debate</span><i aria-hidden="true"></i><span>Resolution</span><i aria-hidden="true"></i><span>Leadership</span><i aria-hidden="true"></i><span>Negotiation</span></div>
+    <div class="marquee-group" aria-hidden="true"><span>Diplomacy</span><i></i><span>Debate</span><i></i><span>Resolution</span><i></i><span>Leadership</span><i></i><span>Negotiation</span></div>
   </div>
 </div>
 
@@ -59,14 +59,13 @@
     <div>
       <p class="eyebrow">MORE THAN A CONFERENCE</p>
       <h2>Big questions.<br><em>Braver conversations.</em></h2>
-      <p>CMRIT MUN brings students together to take on the questions shaping our world. Represent a perspective, challenge an assumption, and work with other delegates to turn disagreement into something constructive.</p>
-      <p>New to the committee room? You belong here. Bring your curiosity; the rest is learned one speech, one note, and one negotiation at a time.</p>
+      <p>The third edition of CMRIT Model United Nations brings delegates together to examine current issues through the perspectives of the countries and stakeholders they represent. In committee, research your position, debate competing views, negotiate with fellow delegates, and work toward practical resolutions.</p>
+      <p>Whether this is your first conference or you have attended before, CMRIT MUN is a place to build confidence in public speaking, sharpen your research and critical thinking, and experience how policy takes shape through discussion.</p>
     </div>
     <div class="about-note">
       <span class="note-index">A DIFFERENT KIND OF CLASSROOM</span>
       <blockquote>“Listen closely. Speak with purpose. Leave room for a better answer.”</blockquote>
       <span class="note-rule"></span>
-      <p>Curiosity is your only prerequisite.</p>
     </div>
   </div>
 </section>
@@ -74,9 +73,13 @@
 <section id="committees" class="sec dark">
   <div class="wrap">
     <h2 class="center">Committees</h2>
-    <p class="sub center">Seven rooms. Seven questions worth arguing about.</p>
-    <div class="grid" id="cgrid"></div>
-    <p class="provisional-note">Committee names and agendas shown here are illustrative placeholders.</p>
+    <p class="sub center">Five rooms. Five questions worth arguing about.</p>
+    <div class="committee-carousel" role="region" aria-label="Committee poster carousel">
+      <button class="carousel-arrow prev" id="committee-prev" type="button" aria-label="Previous committee">‹</button>
+      <div id="cgrid" class="committee-stage" role="group" aria-label="Committee posters" tabindex="0"></div>
+      <button class="carousel-arrow next" id="committee-next" type="button" aria-label="Next committee">›</button>
+    </div>
+    <p id="committee-status" class="sr-only" aria-live="polite" aria-atomic="true"></p>
   </div>
 </section>
 
@@ -136,7 +139,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-3">Where and when will it take place?</button>
-        <div class="faq-answer" id="faq-answer-3" aria-hidden="true" inert><div><p>CMR Institute of Technology, Hyderabad. Conference dates will be announced soon.</p></div></div>
+        <div class="faq-answer" id="faq-answer-3" aria-hidden="true" inert><div><p>CMR Institute of Technology, Hyderabad. The conference will take place from 27 to 29 January 2027.</p></div></div>
       </div>
       <div class="faq-item">
         <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-4">Are the agendas final?</button>
@@ -147,10 +150,25 @@
 </section>
 
 <footer>
-  <h3>CMRIT <span class="gold">MUN</span></h3>
-  <p>CMR Institute of Technology · Hyderabad, Telangana</p>
-  <p class="links"><a href="https://instagram.com/cmritmun" target="_blank" rel="noopener">@cmritmun</a><a href="https://instagram.com/cmrittelangana" target="_blank" rel="noopener">@cmrittelangana</a></p>
-  <small>Concept preview · Conference details and committee information are provisional.</small>
+  <div class="footer-brand">
+    <h3>CMRIT <span class="gold">MUN</span></h3>
+    <p>CMR Institute of Technology · Hyderabad, Telangana</p>
+  </div>
+  <div class="footer-columns">
+    <section class="footer-column" aria-labelledby="footer-follow">
+      <h4 id="footer-follow">Follow us</h4>
+      <div class="footer-links">
+        <a href="https://instagram.com/cmritmun" target="_blank" rel="noopener">@cmritmun</a>
+      </div>
+    </section>
+    <section class="footer-column" aria-labelledby="footer-contact">
+      <h4 id="footer-contact">Contact us</h4>
+      <dl class="footer-contact-list">
+        <div><dt>Email</dt><dd><a href="mailto:mun@cmritonline.ac.in">mun@cmritonline.ac.in</a></dd></div>
+      </dl>
+    </section>
+  </div>
+  <small>© 2026 CMRIT MUN. All rights reserved.</small>
 </footer>
 <button id="top" aria-label="Back to top">↑</button>
 <script src="script.js"></script>
