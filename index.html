@@ -6,18 +6,21 @@
 <title>CMRIT MUN | CMR Institute of Technology, Hyderabad</title>
 <meta name="description" content="CMRIT Model United Nations at CMR Institute of Technology, Hyderabad. Conference details will be announced soon.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Cinzel:wght@500;700;900&family=Lora:ital,wght@0,400;0,500;1,400;1,500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Anton&family=Cinzel:wght@500;700;900&family=Lora:ital,wght@0,400;0,500;1,400;1,500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="sections.css">
+<link rel="stylesheet" href="responsive.css">
 </head>
 <body>
 <div id="progress"></div>
 
 <header id="nav">
-  <a href="#home" class="brand"><img src="images/logo.png" alt="CMRIT Model United Nations 2027"></a>
+  <a href="#home" class="brand"><img src="images/logo.png" alt="CMRIT Model United Nations 2027"><img class="chapter-mark" src="images/chapter ii.png" alt="Chapter II"></a>
   <button id="burger" aria-label="Menu"><span></span><span></span></button>
   <nav id="menu">
     <a href="#about">About</a><a href="#committees">Committees</a><a href="#schedule">Experience</a>
-    <a href="#team">Secretariat</a><a href="#faq">FAQ</a><a href="#register" class="btn sm">Register interest</a>
+    <a href="#team">Secretariat</a><a href="#gallery">Gallery</a><a href="#faq">FAQ</a>
+    <button class="btn sm" type="button" disabled>Register soon</button>
   </nav>
 </header>
 
@@ -26,24 +29,44 @@
   <div class="hero-in">
     <div class="hero-copy">
       <p class="kicker"><span></span> CMR Institute of Technology · Hyderabad</p>
-      <h1><span class="hero-title-main">A seat at the table.</span><br><em>A VOICE THAT MATTERS.</em></h1>
+      <h1><img class="hero-title-image" src="images/tittle.png" alt="CMRIT MUN Chapter II — Verity. Voice. Vision."></h1>
       <p class="tag">Three days of diplomacy, debate, and ideas in motion. Step into the room, present your case, and help shape what comes next.</p>
-      <div class="hero-meta"><span>CMRIT MODEL UNITED NATIONS</span><i></i><span>27–29 JANUARY 2027</span></div>
-      <div class="cta"><a href="#register" class="btn">Register your interest</a><a href="#committees" class="btn ghost">Explore committees <span aria-hidden="true">↗</span></a></div>
+      <div class="hero-meta"><span>CMRIT MODEL UNITED NATIONS</span><i></i><span>28–30 JANUARY 2027</span></div>
+      <div class="cta"><button class="btn" type="button" disabled>Registration coming soon</button><a href="#committees" class="btn ghost">Explore committees <span aria-hidden="true">↗</span></a></div>
     </div>
     <div class="orbit-mark" aria-label="Diplomacy, debate, dialogue">
-      <svg viewBox="0 0 120 120" role="img" aria-hidden="true">
-        <defs><path id="orbitPath" d="M60,60 m-43,0 a43,43 0 1,1 86,0 a43,43 0 1,1 -86,0"/></defs>
-        <circle cx="60" cy="60" r="31"/>
-        <text><textPath href="#orbitPath">DIPLOMACY · DEBATE · DIALOGUE · </textPath></text>
+      <svg viewBox="0 0 240 240" role="img" aria-hidden="true">
+        <g class="orbit-design">
+          <path d="M120 22V1"/>
+          <path d="M120 22V1" transform="rotate(60 120 120)"/>
+          <path d="M120 22V1" transform="rotate(120 120 120)"/>
+          <path d="M120 22V1" transform="rotate(180 120 120)"/>
+          <path d="M120 22V1" transform="rotate(240 120 120)"/>
+          <path d="M120 22V1" transform="rotate(300 120 120)"/>
+          <path d="M120 22V8" transform="rotate(30 120 120)"/>
+          <path d="M120 22V8" transform="rotate(90 120 120)"/>
+          <path d="M120 22V8" transform="rotate(150 120 120)"/>
+          <path d="M120 22V8" transform="rotate(210 120 120)"/>
+          <path d="M120 22V8" transform="rotate(270 120 120)"/>
+          <path d="M120 22V8" transform="rotate(330 120 120)"/>
+        </g>
       </svg>
-      <span>MUN</span>
+      <img class="orbit-logo" src="images/mun.png" alt="CMRIT MUN emblem">
     </div>
   </div>
-  <div class="hero-gallery" aria-label="A glimpse of the MUN experience">
-    <article class="gallery-card gallery-debate"><span>01 / THE FLOOR</span><b>Make your<br>case.</b><i>DEBATE</i></article>
-    <article class="gallery-card gallery-diplomacy"><span>02 / THE ROOM</span><b>Find common<br>ground.</b><i>DIPLOMACY</i></article>
-    <article class="gallery-card gallery-resolution"><span>03 / THE OUTCOME</span><b>Turn ideas<br>into action.</b><i>RESOLUTION</i></article>
+  <div class="hero-countdown" role="timer" aria-live="off" aria-label="Conference countdown" data-countdown-target="2027-01-28T09:00:00+05:30">
+    <div class="countdown-copy">
+      <p class="countdown-heading">CONFERENCE OPENS IN</p>
+    </div>
+    <div class="countdown-clock">
+      <div class="countdown-unit"><span class="countdown-value" data-countdown-days>--</span><span class="countdown-unit-label">DAYS</span></div>
+      <span class="countdown-separator" aria-hidden="true">:</span>
+      <div class="countdown-unit"><span class="countdown-value" data-countdown-hours>--</span><span class="countdown-unit-label">HOURS</span></div>
+      <span class="countdown-separator" aria-hidden="true">:</span>
+      <div class="countdown-unit"><span class="countdown-value" data-countdown-minutes>--</span><span class="countdown-unit-label">MINUTES</span></div>
+      <span class="countdown-separator" aria-hidden="true">:</span>
+      <div class="countdown-unit"><span class="countdown-value" data-countdown-seconds>--</span><span class="countdown-unit-label">SECONDS</span></div>
+    </div>
   </div>
 </section>
 
@@ -59,7 +82,7 @@
     <div>
       <p class="eyebrow">MORE THAN A CONFERENCE</p>
       <h2>Big questions.<br><em>Braver conversations.</em></h2>
-      <p>The third edition of CMRIT Model United Nations brings delegates together to examine current issues through the perspectives of the countries and stakeholders they represent. In committee, research your position, debate competing views, negotiate with fellow delegates, and work toward practical resolutions.</p>
+      <p>The second edition of CMRIT Model United Nations brings delegates together to examine current issues through the perspectives of the countries and stakeholders they represent. In committee, research your position, debate competing views, negotiate with fellow delegates, and work toward practical resolutions.</p>
       <p>Whether this is your first conference or you have attended before, CMRIT MUN is a place to build confidence in public speaking, sharpen your research and critical thinking, and experience how policy takes shape through discussion.</p>
     </div>
     <div class="about-note">
@@ -72,8 +95,8 @@
 
 <section id="committees" class="sec dark">
   <div class="wrap">
-    <h2 class="center">Committees</h2>
-    <p class="sub center">Five rooms. Five questions worth arguing about.</p>
+    <h2 class="center">Choose your <span class="gold">committee</span><span class="gold">.</span></h2>
+    <p class="sub center">Click your card to know more.</p>
     <div class="committee-carousel" role="region" aria-label="Committee poster carousel">
       <button class="carousel-arrow prev" id="committee-prev" type="button" aria-label="Previous committee">‹</button>
       <div id="cgrid" class="committee-stage" role="group" aria-label="Committee posters" tabindex="0"></div>
@@ -90,38 +113,31 @@
     <p class="sub center">A draft of the journey, from first introductions to final resolutions.</p>
     <div class="tabs" id="tabs"><button class="on" data-t="0">01 · Arrive</button><button data-t="1">02 · Engage</button><button data-t="2">03 · Resolve</button></div>
     <ul class="timeline" id="timeline"></ul>
-    <p class="note center">Illustrative programme only. Final schedule will be announced with conference details.</p>
   </div>
 </section>
 
-<section id="team" class="sec dark">
-  <div class="wrap">
-    <p class="eyebrow center">THE PEOPLE BEHIND THE PLACARDS</p>
-    <h2 class="center">The Secretariat</h2>
-    <div class="grid team">
-      <div class="person"><i>SG</i><h4>Secretary General</h4><p>To be announced</p></div>
-      <div class="person"><i>DG</i><h4>Director General</h4><p>To be announced</p></div>
-      <div class="person"><i>USG</i><h4>Under Secretary General</h4><p>To be announced</p></div>
-      <div class="person"><i>FC</i><h4>Faculty Convener</h4><p>CMR Institute of Technology</p></div>
+<section id="team" class="sec team-section" aria-label="Our team">
+  <div class="tw">
+    <div class="tw-head">
+      <h2>Meet the team</h2>
+      <p>The 23 people behind the work. Hover over a photo to weigh it down, or drag sideways to browse.</p>
+    </div>
+    <div class="tw-stage">
+      <svg class="tw-line" aria-hidden="true"><path d=""></path></svg>
     </div>
   </div>
 </section>
 
-<section id="register" class="sec">
-  <div class="wrap narrow">
-    <p class="eyebrow center">YOUR NEXT STEP</p>
-    <h2 class="center">The first note<br><em>is yours to send.</em></h2>
-    <p class="sub center">Share your interest while conference details are being prepared.</p>
-    <form id="form" novalidate>
-      <label>Full name<input name="name" required placeholder="Your name"></label>
-      <label>Email<input name="email" type="email" required placeholder="you@college.edu"></label>
-      <label>Institution<input name="inst" required placeholder="College or school"></label>
-      <label>Preferred committee<select name="com" id="comSel"></select></label>
-      <label>Experience
-        <select name="exp"><option>First timer</option><option>1 to 3 conferences</option><option>4+ conferences</option></select></label>
-      <button class="btn" type="submit">Send your interest</button>
-      <p id="msg" role="status"></p>
-    </form>
+<section id="gallery" class="sec gallery-section">
+  <div class="wrap">
+    <div class="gallery-heading">
+      <h2>Highlights from the <em>last edition</em></h2>
+    </div>
+    <div class="gallery-stage" role="region" aria-label="Automatically rotating highlights from the last edition.">
+      <div class="gallery-spin">
+        <div class="gallery-ring" id="gallery-ring"></div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -139,7 +155,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-3">Where and when will it take place?</button>
-        <div class="faq-answer" id="faq-answer-3" aria-hidden="true" inert><div><p>CMR Institute of Technology, Hyderabad. The conference will take place from 27 to 29 January 2027.</p></div></div>
+        <div class="faq-answer" id="faq-answer-3" aria-hidden="true" inert><div><p>CMR Institute of Technology, Hyderabad. The conference will take place from 28 to 30 January 2027.</p></div></div>
       </div>
       <div class="faq-item">
         <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-4">Are the agendas final?</button>
@@ -151,7 +167,7 @@
 
 <footer>
   <div class="footer-brand">
-    <h3>CMRIT <span class="gold">MUN</span></h3>
+    <h3><img class="footer-logo" src="images/logo.png" alt="CMRIT MUN 2027"></h3>
     <p>CMR Institute of Technology · Hyderabad, Telangana</p>
   </div>
   <div class="footer-columns">
@@ -171,6 +187,11 @@
   <small>© 2026 CMRIT MUN. All rights reserved.</small>
 </footer>
 <button id="top" aria-label="Back to top">↑</button>
-<script src="script.js"></script>
+<script src="scripts/shared.js"></script>
+<script src="scripts/gallery.js"></script>
+<script src="scripts/team.js"></script>
+<script src="scripts/countdown.js"></script>
+<script src="scripts/committees.js"></script>
+<script src="scripts/site.js"></script>
 </body>
 </html>
