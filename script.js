@@ -212,9 +212,3 @@ $('#form').onsubmit=e=>{
  if(!ok){m.style.color='#e5a04b';m.textContent='Please fill in the highlighted fields.';return}
  m.style.color='#f3d58a';m.textContent=`Thanks, ${f.name.value.split(' ')[0]}. This preview form is not connected yet; please follow @cmritmun for updates.`;f.reset();
 };
-
-// Cursor spotlight
-addEventListener('pointermove',e=>{
- document.body.style.setProperty('--mx',e.clientX+'px');
- document.body.style.setProperty('--my',e.clientY+'px');
-},{passive:true});
