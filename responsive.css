@@ -29,11 +29,15 @@
   :root { --bar-width: 94vw; }
   header { padding-left: 1rem; }
   .hero { min-height: max(46.875rem, 100vh); padding: clamp(7.5rem, 34vw, 8.4375rem) 0 1rem; }
+  .orbit-mark { display: none; }
+  #gallery {
+    --gallery-card-width: min(60vw, 240px);
+    --gallery-card-height: min(34.5vw, 138px);
+    --gallery-perspective: 720px;
+  }
   .footer-columns { grid-template-columns: 1fr; gap: 1.5rem; }
   .hero-in { display: block; }
   h1 { font-size: clamp(3rem, 12vw, 4.4rem); }
-  .orbit-mark { position: absolute; top: -83px; right: 31px; width: 90px; height: 90px; }
-  .orbit-logo { width: 78%; height: 78%; }
   .hero-meta { flex-wrap: wrap; font-size: .59rem; }
   .hero-countdown { flex-direction: column; align-items: stretch; gap: .8rem; margin-top: clamp(2rem, 9vw, 2.5rem); padding: .85rem .65rem; }
   .countdown-copy { text-align: center; }
